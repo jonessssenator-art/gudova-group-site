@@ -1,7 +1,7 @@
 /* Isolated Liquid Glass concept. Loaded only by liquid-glass.html. */
 html[data-variant]{--surface:transparent;--surface-2:transparent;--card:rgba(40,60,76,.56);--fg:#f2f5f7;--secondary:#d3dce3;--accent:#ffb162;--border:rgba(255,255,255,.24);--glass:rgba(26,43,58,.65);background:#182d3e;color-scheme:dark}
 body.liquid-preview{background:transparent;color:var(--fg)}
-.glass-scene{position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(120deg,rgba(14,29,44,.78),rgba(25,49,68,.38)),url('../images/company-construction.png') center/cover no-repeat}
+.glass-scene{position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(120deg,rgba(14,29,44,.78),rgba(25,49,68,.38)),url('../images/company-construction-web.jpg') center/cover no-repeat}
 .liquid-preview section,.liquid-preview .site-footer{background:transparent!important}
 .liquid-preview .reference-header{position:absolute;top:20px;left:3%;width:94%;border-radius:24px;background:linear-gradient(120deg,#ffffff30,#ffffff0b)!important;color:#fff;border:1px solid #ffffff50;box-shadow:inset 0 1px 0 #ffffff70,0 12px 40px #00101c30;-webkit-backdrop-filter:blur(24px) saturate(150%);backdrop-filter:blur(24px) saturate(150%)}
 .liquid-preview .reference-header-inner{padding:0 28px}.liquid-preview .reference-top{min-height:88px;padding:16px 0}.liquid-preview .reference-header .logo-mark img{filter:drop-shadow(0 1px 2px #fff8)}
@@ -29,7 +29,7 @@ body.liquid-preview{background:transparent;color:var(--fg)}
 .liquid-preview :is(.back-to-top,.mobile-bar,.callback-dialog,.mobile-menu){background:#203b50d9;-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);border:1px solid #ffffff40;box-shadow:inset 0 1px 0 #ffffff50,0 10px 30px #0003;color:#fff}
 .liquid-preview .header-services nav{background:#203b50ef!important;-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border-radius:16px!important}.liquid-preview .header-services nav a{color:#fff!important}
 .liquid-preview :focus-visible{outline:2px solid #ffbd7e;outline-offset:4px}
-html[data-variant=light] .glass-scene{background-image:linear-gradient(120deg,#dbe7edbf,#8aa4b750),url('../images/company-construction.png')}
+html[data-variant=light] .glass-scene{background-image:linear-gradient(120deg,#dbe7edbf,#8aa4b750),url('../images/company-construction-web.jpg')}
 html[data-variant=light]{--fg:#142c3e;--secondary:#29475d;--border:#28455b40;--accent:#a34b27;color-scheme:light}
 html[data-variant=light] .liquid-preview :is(.service-detail,.phase,.tl-step,.proj-panel,.document-card,.testi-card,.founder-layout,.form-card,.credential-list){background:linear-gradient(130deg,#ffffffcc,#edf5f77a)!important}
 @media(max-width:760px){
@@ -41,7 +41,7 @@ html[data-variant=light] .liquid-preview :is(.service-detail,.phase,.tl-step,.pr
 @media(max-width:360px){.liquid-preview .reference-wordmark{font-size:9px}.liquid-preview .hero-copy h1,.liquid-preview .hero-copy h2{font-size:32px!important}}
 @media(prefers-reduced-transparency:reduce){.liquid-preview :is(.service-detail,.phase,.form-card,.reference-header){background:#263e50!important;backdrop-filter:none}}
 /* Keep the architectural backdrop quiet behind long text. */
-.glass-scene{filter:blur(7px);transform:scale(1.04);background-image:linear-gradient(120deg,#0e1d2cd9,#193144aa),url('../images/company-construction.png')}
+.glass-scene{filter:blur(7px);transform:scale(1.04);background-image:linear-gradient(120deg,#0e1d2cd9,#193144aa),url('../images/company-construction-web.jpg')}
 .liquid-preview :is(.phase,.service-detail,.form-card,.testi-card,.credential-list){background:linear-gradient(130deg,#ffffff20,#192f458c)!important}
 .liquid-preview .hero .lede{display:flex;align-items:center;flex-wrap:wrap;gap:14px}
 @media(max-width:760px){.liquid-preview .hero .lede{display:flex;flex-direction:column;align-items:flex-start;gap:3px}.liquid-preview .hero .slider-controls{display:flex;flex-wrap:nowrap;gap:4px;border-radius:40px}.liquid-preview .slide-dots{order:initial;display:flex;width:auto;gap:0}.liquid-preview .slide-dots button{width:19px}.liquid-preview .slider-controls>button{width:36px;height:36px;flex:0 0 36px}.liquid-preview .hero .slider-controls{max-width:calc(100% - 40px)}}
@@ -49,8 +49,8 @@ html[data-variant=light] .liquid-preview :is(.service-detail,.phase,.tl-step,.pr
 /* Readable material tokens. Photograph-backed elements keep their own palette. */
 html[data-variant=navy]{--fg:#f6f8fa;--secondary:#dbe4ec;--accent:#ffb162;--glass-panel:rgba(22,43,61,.9);--glass-field:#172d40;--glass-line:#8fa5b866;--glass-muted:#d1dce6;--glass-link:#ffba78}
 html[data-variant=light]{--fg:#162d3f;--secondary:#304b60;--accent:#9b451b;--glass-panel:rgba(246,249,250,.94);--glass-field:#fff;--glass-line:#526b8055;--glass-muted:#3b566b;--glass-link:#904015}
-html[data-variant=light] .glass-scene{background-image:linear-gradient(120deg,#eef3f5f2,#e6eef1e8),url('../images/company-construction.png')}
-html[data-variant=navy] .glass-scene{background-image:linear-gradient(120deg,#0d2033ed,#1c354bd9),url('../images/company-construction.png')}
+html[data-variant=light] .glass-scene{background-image:linear-gradient(120deg,#eef3f5f2,#e6eef1e8),url('../images/company-construction-web.jpg')}
+html[data-variant=navy] .glass-scene{background-image:linear-gradient(120deg,#0d2033ed,#1c354bd9),url('../images/company-construction-web.jpg')}
 html[data-variant] .liquid-preview :is(.service-detail,.phase,.tl-step,.proj-panel,.document-card,.testi-card,.founder-layout,.form-card,.credential-list,.service-ribbon){background:linear-gradient(135deg,#ffffff0d,transparent 60%),var(--glass-panel)!important;border-color:var(--glass-line)!important}
 html[data-variant] .liquid-preview :is(h1,h2,h3,h4,h5,h6,.tl-title,.pp-title,.testi-who b,.founder-path span,.contact-statement,.cta-fallback a,.option-chip,.form-success h3){color:var(--fg)}
 html[data-variant] .liquid-preview :is(.tl-step p,.testi-card p,.testi-who span,.phase-body li,.service-detail li,.founder-copy p,.founder-quote,.founder-quote p,.credential-list p,.proj-summary p,.pp-body,.pp-meta,.pp-meta dt,.pp-meta dd,.field-group label,.form-card p,.form-card label,.site-footer,.footer-bottom,.footer-brand p,.footer-tagline,.rail-label){color:var(--secondary)}
@@ -119,3 +119,8 @@ html.lenis,html.lenis body{scroll-behavior:auto!important}
  .liquid-preview .site-header.reference-header,
  .liquid-preview .site-header.reference-header.is-scrolled{position:absolute;top:12px}
 }
+
+/* Native scrolling without large live blur surfaces or per-letter reveals. */
+.liquid-preview :is(.service-detail,.phase,.tl-step,.proj-panel,.document-card,.testi-card,.founder-layout,.form-card,.credential-list,.service-ribbon,.back-to-top){-webkit-backdrop-filter:none;backdrop-filter:none}
+.liquid-preview .glass-scene{filter:none;transform:none}
+.liquid-preview .reveal-on-scroll,.liquid-preview .reveal-on-scroll.is-pending{opacity:1;filter:none;transform:none;transition:none}
