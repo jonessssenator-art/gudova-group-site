@@ -124,3 +124,8 @@ html.lenis,html.lenis body{scroll-behavior:auto!important}
 .liquid-preview :is(.service-detail,.phase,.tl-step,.proj-panel,.document-card,.testi-card,.founder-layout,.form-card,.credential-list,.service-ribbon,.back-to-top){-webkit-backdrop-filter:none;backdrop-filter:none}
 .liquid-preview .glass-scene{filter:none;transform:none}
 .liquid-preview .reveal-on-scroll,.liquid-preview .reveal-on-scroll.is-pending{opacity:1;filter:none;transform:none;transition:none}
+
+@media(max-width:760px){
+ html[data-variant=light] .glass-scene{background-image:linear-gradient(120deg,#eef3f5f2,#e6eef1e8),url('../images/company-construction-mobile.jpg')}
+ html[data-variant=navy] .glass-scene{background-image:linear-gradient(120deg,#0d2033ed,#1c354bd9),url('../images/company-construction-mobile.jpg')}
+}
