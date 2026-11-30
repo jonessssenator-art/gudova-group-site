@@ -133,3 +133,10 @@ html.lenis,html.lenis body{scroll-behavior:auto!important}
 /* Photographs are already graded; use a static scrim for readable hero copy. */
 .liquid-preview .smart-hero .hero-photo{filter:none}
 html[data-variant] .liquid-preview .hero-slide::after{background:linear-gradient(90deg,rgba(5,20,34,.76),rgba(6,23,38,.52) 65%,rgba(8,25,41,.24)),linear-gradient(0deg,#132d4866,transparent 60%)!important}
+
+/* Brand descriptor beside the wordmark, stacked on compact screens. */
+.liquid-preview .header-brand{display:flex;align-items:center;gap:20px;min-width:0}
+.liquid-preview .header-tagline{display:block;flex-shrink:0;border-left:1px solid #ffffff50;padding-left:20px;color:#edf2f6;font:400 13px/1.5 var(--font-sans);text-transform:none}
+.liquid-preview .reference-top{gap:24px}
+@media(max-width:1200px){.liquid-preview .header-brand{align-items:flex-start;flex-direction:column;gap:6px}.liquid-preview .header-tagline{border:0;padding:0;font-size:11px;line-height:1.35}.liquid-preview .header-tagline br{display:none}}
+@media(max-width:760px){.liquid-preview .header-brand{flex:1;gap:5px}.liquid-preview .header-tagline{max-width:190px;font-size:10px;line-height:1.35}.liquid-preview .reference-top{gap:10px}.liquid-preview .header-brand .logo-mark{max-width:100%}}
