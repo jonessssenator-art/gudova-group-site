@@ -129,3 +129,7 @@ html.lenis,html.lenis body{scroll-behavior:auto!important}
  html[data-variant=light] .glass-scene{background-image:linear-gradient(120deg,#eef3f5f2,#e6eef1e8),url('../images/company-construction-mobile.jpg')}
  html[data-variant=navy] .glass-scene{background-image:linear-gradient(120deg,#0d2033ed,#1c354bd9),url('../images/company-construction-mobile.jpg')}
 }
+
+/* Photographs are already graded; use a static scrim for readable hero copy. */
+.liquid-preview .smart-hero .hero-photo{filter:none}
+html[data-variant] .liquid-preview .hero-slide::after{background:linear-gradient(90deg,rgba(5,20,34,.76),rgba(6,23,38,.52) 65%,rgba(8,25,41,.24)),linear-gradient(0deg,#132d4866,transparent 60%)!important}
