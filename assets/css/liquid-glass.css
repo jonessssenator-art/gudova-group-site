@@ -1,4 +1,4 @@
-/* Isolated Liquid Glass concept. Loaded only by liquid-glass.html. */
+/* Main GUDOVA GROUP design: Liquid Glass, light and dark themes. */
 html[data-variant]{--surface:transparent;--surface-2:transparent;--card:rgba(40,60,76,.56);--fg:#f2f5f7;--secondary:#d3dce3;--accent:#ffb162;--border:rgba(255,255,255,.24);--glass:rgba(26,43,58,.65);background:#182d3e;color-scheme:dark}
 body.liquid-preview{background:transparent;color:var(--fg)}
 .glass-scene{position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(120deg,rgba(14,29,44,.78),rgba(25,49,68,.38)),url('../images/company-construction-web.jpg') center/cover no-repeat}
