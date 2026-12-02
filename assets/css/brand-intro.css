@@ -1,4 +1,4 @@
-.brand-intro{position:fixed;inset:0;z-index:10000;pointer-events:none;background:#414141;contain:strict;animation:intro-exit .35s cubic-bezier(.23,1,.32,1) 2.55s both}
+.brand-intro{position:fixed;inset:0;z-index:10000;pointer-events:none;background:#686868;contain:strict;animation:intro-exit .35s cubic-bezier(.23,1,.32,1) 2.55s both}
 .brand-intro-content{position:absolute;top:50%;left:50%;width:min(320px,72vw);transform:translate(-50%,-50%);text-align:center}
 .brand-intro-mark{position:relative;width:100%;aspect-ratio:181/90}
 .brand-intro-mark svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
@@ -6,6 +6,6 @@
 .brand-intro-outline{filter:drop-shadow(0 0 2px #ff7b1c) drop-shadow(0 0 7px #ff7b1c);animation:intro-outline 1.45s ease both}
 .brand-intro-outline path{fill:none;stroke:#ffc276;stroke-width:.8;stroke-linejoin:round;stroke-dasharray:1;animation:intro-draw 1.05s ease-in-out both}
 .brand-intro-name{font:14px/1.6 GudovaMichroma,sans-serif;letter-spacing:.08em;color:#ffb36b;white-space:nowrap;margin-top:18px;animation:intro-name .45s cubic-bezier(.23,1,.32,1) .8s both}
-.brand-intro-glow{position:absolute;inset:15%;background:radial-gradient(ellipse,#ff96361c,transparent 65%);animation:intro-glow 1.5s ease both}
+.brand-intro-glow{position:absolute;inset:15%;background:radial-gradient(ellipse,#ffffff0d,transparent 65%);animation:intro-glow 1.5s ease both}
 @keyframes intro-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes intro-outline{0%{opacity:0}15%,70%{opacity:1}100%{opacity:0}}@keyframes intro-fill{0%,40%{opacity:0}100%{opacity:1}}@keyframes intro-name{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}@keyframes intro-glow{0%{opacity:0}50%{opacity:1}100%{opacity:.2}}@keyframes intro-exit{from{opacity:1}to{opacity:0;visibility:hidden}}
 @media(prefers-reduced-motion:reduce){.brand-intro{display:none!important;animation:none!important}}
