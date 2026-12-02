@@ -2,7 +2,7 @@
 
 Актуальная основная версия сайта, утверждённая 30 ноября 2026 года: Liquid Glass, светлая и тёмная темы.
 
-Основной домен: https://gudovagroup.ru/ (ожидается настройка DNS в Beget).
+Основной сайт: https://gudovagroup.ru/
 Репозиторий: https://github.com/jonessssenator-art/gudova-group-site
 
 ## Файлы
@@ -20,4 +20,8 @@
 
 ## Домен
 
-2 декабря 2026: подготовлена привязка gudovagroup.ru, файл CNAME и canonical/og:url. DNS обслуживает Beget. Для завершения заменить A корня 176.57.65.198 на 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153; для www указать CNAME jonessssenator-art.github.io. После обновления DNS проверить выпуск сертификата и включить HTTPS в GitHub Pages. MX и TXT не менять.
+Подключён 2 декабря 2026 года: https://gudovagroup.ru/. DNS настроен в Beget, CNAME сохранён в корне, canonical и Open Graph указывают на основной домен.
+
+GitHub Pages выпустил сертификат для gudovagroup.ru и www.gudovagroup.ru. Обязательный HTTPS включён. Проверены ответы 200 страницы, CSS и мобильной фотографии; HTTP и www перенаправляются на https://gudovagroup.ru/.
+
+DNS корня: A 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153. www: CNAME jonessssenator-art.github.io. Почтовые записи сохранены.
