@@ -1,4 +1,4 @@
-.brand-intro{position:fixed;inset:0;z-index:10000;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,#281d17,#090e14 70%);contain:strict;animation:intro-exit .35s cubic-bezier(.23,1,.32,1) 1.55s both}
+.brand-intro{position:fixed;inset:0;z-index:10000;pointer-events:none;background:#414141;contain:strict;animation:intro-exit .35s cubic-bezier(.23,1,.32,1) 2.55s both}
 .brand-intro-content{position:absolute;top:50%;left:50%;width:min(320px,72vw);transform:translate(-50%,-50%);text-align:center}
 .brand-intro-mark{position:relative;width:100%;aspect-ratio:181/90}
 .brand-intro-mark svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}

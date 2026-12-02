@@ -140,3 +140,13 @@ html[data-variant] .liquid-preview .hero-slide::after{background:linear-gradient
 .liquid-preview .reference-top{gap:24px}
 @media(max-width:1200px){.liquid-preview .header-brand{align-items:flex-start;flex-direction:column;gap:6px}.liquid-preview .header-tagline{border:0;padding:0;font-size:11px;line-height:1.35}.liquid-preview .header-tagline br{display:none}}
 @media(max-width:760px){.liquid-preview .header-brand{flex:1;gap:5px}.liquid-preview .header-tagline{max-width:190px;font-size:10px;line-height:1.35}.liquid-preview .reference-top{gap:10px}.liquid-preview .header-brand .logo-mark{max-width:100%}}
+
+/* Author signature, selected preview 2. */
+.liquid-preview .footer-bottom .studio-credit{display:inline-flex;align-items:center;gap:20px;flex-shrink:0;text-decoration:none;min-height:44px}
+.studio-credit span{font-size:12px;line-height:1.4}
+.studio-credit strong{position:relative;font-size:29px;font-weight:500;line-height:1.4;letter-spacing:-.06em;padding-bottom:4px;color:var(--text,inherit)}
+.studio-credit strong::after{content:'';position:absolute;left:0;bottom:0;width:100%;height:2px;background:var(--orange);transform:scaleX(.35);transform-origin:left;transition:transform .3s cubic-bezier(.23,1,.32,1)}
+.studio-credit:focus-visible{outline:2px solid var(--orange);outline-offset:6px;border-radius:2px}
+.studio-credit:focus-visible strong::after{transform:scaleX(1)}
+@media(hover:hover) and (pointer:fine){.studio-credit:hover strong::after{transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){.studio-credit strong::after{transition:none}}
